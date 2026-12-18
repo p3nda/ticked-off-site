@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Ticked-Off: Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; --bg: #ffffff; --fg: #1d1c22; --muted: #5f5c6b; --accent: #5b3f9c; --rule: #e4e1ec; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #0e0e11; --fg: #ecebf1; --muted: #a4a1b0; --accent: #a993e6; --rule: #2a2833; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  main { max-width: 42rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+  h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 .25rem; }
+  h2 { font-size: 1.25rem; margin: 2.25rem 0 .5rem; padding-top: 1.25rem; border-top: 1px solid var(--rule); }
+  p, li { margin: .5rem 0; }
+  ul { padding-left: 1.25rem; }
+  .meta { color: var(--muted); margin: 0 0 1.5rem; }
+  .summary { border-left: 3px solid var(--accent); padding: .25rem 0 .25rem 1rem; }
+  a { color: var(--accent); }
+  footer { margin-top: 3rem; color: var(--muted); font-size: .9rem; }
+</style>
+</head>
+<body>
+<main>
+<h1>Privacy Policy</h1>
+<p class="meta">Ticked-Off &middot; Effective 18 December 2026</p>
+
+<div class="summary">
+<p><strong>The short version:</strong> Ticked-Off has no accounts, no ads, no analytics and no tracking. Your tasks, lists, notes and events are stored on your device, encrypted. If you choose to turn on sync or share a list, your data is encrypted on your device before it is sent, and the sync server stores only scrambled data that the developer cannot read.</p>
+</div>
+
+<h2>Who we are</h2>
+<p>Ticked-Off is made by Amanda Fernandez, an independent developer (&ldquo;I&rdquo;, &ldquo;me&rdquo;). This policy explains what the Ticked-Off app does with your information.</p>
+
+<h2>What stays on your device</h2>
+<p>Everything you create in Ticked-Off (tasks, lists, notes, notebooks, events, reminders and settings) is stored only on your device unless you turn on sync or share a list. On iPhone, iPad and Mac:</p>
+<ul>
+  <li>The app's whole database is encrypted, and the text of your tasks and notes is encrypted a second time. The keys are kept in your device's Keychain and never leave the device.</li>
+  <li>Home Screen widgets get their own encrypted copy of your upcoming tasks and events, kept in storage shared only between the app and its widgets.</li>
+  <li>Encryption keys are stored &ldquo;this device only&rdquo;, so they are not included in iCloud Keychain.</li>
+</ul>
+<p>I do not use analytics, crash reporting, advertising, or any third-party tracking or data-collection services. The app does not create an account, and it does not ask for your name, email address or phone number.</p>
+
+<h2>Permissions the app asks for</h2>
+<ul>
+  <li><strong>Calendar.</strong> If you allow it, Ticked-Off shows your calendar events next to your tasks, and can create, edit or delete events when you ask it to. The widgets can also show these events. Calendar data is read and written on your device through Apple's calendar system. It is never sent to me or to the sync server.</li>
+  <li><strong>Camera.</strong> Used only to scan a QR code, to link one of your devices for sync or to join a shared list. The camera image is processed on the device and is not saved or sent anywhere.</li>
+  <li><strong>Notifications.</strong> Reminders for your tasks are scheduled on your device as local notifications. Ticked-Off does not use push notifications and does not send any notification token to a server.</li>
+  <li><strong>Files (Mac only).</strong> If you use Notes &rsaquo; Import Markdown folder, the app reads the folder you pick, once, and copies the notes into its own encrypted storage. It does not keep access to that folder.</li>
+</ul>
+<p>The app does not use your location, contacts, photos, microphone, health data or advertising identifier.</p>
+
+<h2>Sync between your devices (optional, off by default)</h2>
+<p>Sync is off until you turn it on in Settings &rsaquo; Sync. When it is on:</p>
+<ul>
+  <li>Your devices are linked by scanning a QR code. There is no account or password.</li>
+  <li>Before anything leaves your device, your tasks, lists, notes, events and the names of your devices are encrypted with a key that only your linked devices hold (end-to-end encryption, using XChaCha20-Poly1305). The server never receives this key and cannot read your data.</li>
+  <li>The encrypted data is stored on a sync server run by me on Cloudflare's network (Cloudflare Workers), so your other devices can fetch it.</li>
+</ul>
+<p><strong>What the sync server can see.</strong> Because it has to deliver data to the right devices, the server stores or sees some information that is not end-to-end encrypted:</p>
+<ul>
+  <li>a random ID for your sync group, and each linked device's public keys (random values created by the app; they are not tied to your name, Apple ID or the device's hardware identifiers);</li>
+  <li>when each device was added and when it last synced;</li>
+  <li>the encrypted data itself, with its size and when it was uploaded;</li>
+  <li>the IP address of each request. It is used for rate limiting to protect the service from abuse, and it appears, with the request path and time, in the server's operational logs.</li>
+</ul>
+<p>The server does not see your task or note text, list names, device names or your name.</p>
+
+<h2>Sharing a list (optional)</h2>
+<p>You can share a single list with other people by giving them a one-time invite, as a QR code or a link. A shared list works like sync: it has its own encryption key, which only the devices of people in the list hold, and the server stores only encrypted data. The name you type when sharing or joining is visible to the other people in the list, but it is encrypted and the server cannot read it.</p>
+<p>The server sees how many people and devices are in each shared list, which devices belong to the same person, and when each one syncs. Invites expire after 7 days, and the server stores only a fingerprint (hash) of each invite, never the invite itself. If you send an invite link through a messaging app, that app's own privacy policy applies to the message.</p>
+<p>People you share a list with can see and change everything in that list, and they keep a copy if they leave or if the list stops being shared.</p>
+
+<h2>How long data is kept</h2>
+<ul>
+  <li><strong>On your device:</strong> until you delete it in the app, or delete the app.</li>
+  <li><strong>On the sync server:</strong> while at least one of your devices is still syncing. When the last device in a sync group stops syncing, everything stored for that group is deleted. When a list's owner stops sharing it, everything stored for that shared list is deleted. When a device is removed, the encryption key is changed and older encrypted data is replaced.</li>
+  <li><strong>Unused link codes and invites:</strong> deleted after 15 minutes (link codes) or 7 days (invites).</li>
+  <li><strong>Server logs:</strong> kept for a short period by Cloudflare under its standard log retention, then deleted automatically.</li>
+</ul>
+
+<h2>Your choices and control</h2>
+<ul>
+  <li>You can use every feature except sync and sharing without anything leaving your device.</li>
+  <li>To stop syncing, open Settings &rsaquo; Sync &rsaquo; Stop syncing this device. Your data stays on the device.</li>
+  <li>To leave or stop sharing a list, open the list's Share screen.</li>
+  <li>To delete everything on a device, delete the app.</li>
+  <li>You can turn off calendar, camera and notification access at any time in your device's Settings.</li>
+</ul>
+<p>Because the developer cannot read your synced data and there is no account, I cannot look up, recover or hand over your data. If you lose all of your devices, your synced data cannot be recovered by anyone.</p>
+
+<h2>Sharing with third parties</h2>
+<p>I do not sell, rent or share your information. The only third party involved is Cloudflare, which hosts the sync server and processes requests (including IP addresses) on my behalf. It only ever handles encrypted copies of your data.</p>
+
+<h2>Children</h2>
+<p>Ticked-Off is a general productivity app. It is not directed at children, and it does not knowingly collect personal information from anyone.</p>
+
+<h2>Changes to this policy</h2>
+<p>If this policy changes, the new version will be posted on this page with a new effective date. If a change affects what leaves your device, it will also be described in the app's release notes.</p>
+
+<h2>Contact</h2>
+<p>Questions about privacy? <a href="https://github.com/p3nda/ticked-off-site/issues">Open an issue on GitHub</a>, or use the support link on the App Store page.</p>
+
+<footer>&copy; 2026 Amanda Fernandez</footer>
+</main>
+</body>
+</html>
